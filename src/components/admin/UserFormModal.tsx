@@ -9,7 +9,7 @@ interface UserFormData {
   firstName: string;
   lastName: string;
   email: string;
-  password: string;
+  // password: string;
   role: string;
   status: "Active" | "Inactive";
 }
@@ -27,7 +27,7 @@ export default function UserFormModal({ isOpen, onClose, onSubmit, initialData, 
     firstName: "",
     lastName: "",
     email: "",
-    password: "",
+    // password: "",
     role: availableRoles[0] || "",
     status: "Active"
   });
@@ -42,7 +42,7 @@ export default function UserFormModal({ isOpen, onClose, onSubmit, initialData, 
         firstName: "",
         lastName: "",
         email: "",
-        password: "",
+        // password: "",
         role: availableRoles[0] || "",
         status: "Active"
       });
@@ -60,11 +60,11 @@ export default function UserFormModal({ isOpen, onClose, onSubmit, initialData, 
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
       newErrors.email = "Invalid email format";
     }
-    if (!formData.password.trim()) {
-      newErrors.password = "Password is required";
-    } else if (formData.password.length < 6) {
-      newErrors.password = "Password must be at least 6 characters";
-    }
+    // if (!formData.password.trim()) {
+    //   newErrors.password = "Password is required";
+    // } else if (formData.password.length < 6) {
+    //   newErrors.password = "Password must be at least 6 characters";
+    // }
 
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
@@ -125,7 +125,7 @@ export default function UserFormModal({ isOpen, onClose, onSubmit, initialData, 
               {errors.email && <p className="text-xs text-destructive mt-1">{errors.email}</p>}
             </div>
 
-            <div>
+            {/*<div>
               <Label htmlFor="password">Password *</Label>
               <Input
                 id="password"
@@ -136,7 +136,7 @@ export default function UserFormModal({ isOpen, onClose, onSubmit, initialData, 
                 className={errors.password ? "border-destructive" : ""}
               />
               {errors.password && <p className="text-xs text-destructive mt-1">{errors.password}</p>}
-            </div>
+            </div>*/}
 
             <div>
               <Label htmlFor="role">Role *</Label>
