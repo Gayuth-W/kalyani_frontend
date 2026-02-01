@@ -16,7 +16,7 @@ interface BackendUser {
   userFname: string;
   userLname: string;
   email: string;
-  passwordHash: string;
+  // passwordHash: string;
   role: BackendRole;
   createdDate: string;
   active: boolean;
@@ -258,7 +258,7 @@ export default function UserManagement() {
           userFname: userData.firstName.trim(),
           userLname: userData.lastName.trim(),
           email: userData.email.trim(),
-          passwordHash: userData.password,
+          // passwordHash: userData.password,
           role: {
             roleId: selectedRole.roleId,
             roleName: selectedRole.name
@@ -299,7 +299,7 @@ export default function UserManagement() {
         userFname: userData.firstName,
         userLname: userData.lastName,
         email: userData.email,
-        passwordHash: userData.password,
+        // passwordHash: userData.password,
         role: {
           roleId: selectedRole.roleId,
           roleName: selectedRole.name
